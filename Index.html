@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music-Fortnite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+    <img src="assets/images/icon.png" class="splash-logo">
+    <h1>Music-Fortnite</h1>
+    <p>Learn Music the Fun Way</p>
+</div>
+
+<!-- APP CONTENT -->
+<div id="app" class="hidden">
+
+<header>
+    <h2>🎵 Music-Fortnite</h2>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <button onclick="openPage('lessons')">Lessons</button>
+    <button onclick="openPage('practice')">Practice</button>
+    <button onclick="openPage('quiz')">Quiz</button>
+</section>
+
+<!-- LESSONS MENU -->
+<section id="lessons" class="hidden">
+    <h3>Lessons</h3>
+    <button onclick="openPage('melody')">Melody</button>
+    <button onclick="openPage('rhythm')">Rhythm</button>
+    <button onclick="openPage('staff')">Staff</button>
+    <button onclick="openPage('notes')">Notes</button>
+    <button onclick="goHome()">⬅ Back</button>
+</section>
+
+<!-- MELODY -->
+<section id="melody" class="hidden lesson">
+<h3>Melody</h3>
+<p>
+Melody is a sequence of musical notes played one after another.
+It is the part of music that you can sing or hum.
+A melody moves higher or lower in pitch and gives music its identity.
+</p>
+<button onclick="goLessons()">⬅ Back</button>
+</section>
+
+<!-- RHYTHM -->
+<section id="rhythm" class="hidden lesson">
+<h3>Rhythm</h3>
+<p>
+Rhythm is the pattern of sounds and silences in music.
+It controls timing, beats, and tempo.
+Clapping or tapping your foot follows rhythm.
+</p>
+<button onclick="goLessons()">⬅ Back</button>
+</section>
+
+<!-- STAFF -->
+<section id="staff" class="hidden lesson">
+<h3>Staff</h3>
+<img src="assets/images/staff.png" class="staff-img">
+<p>
+The staff has five lines and four spaces.
+Notes are written on the lines and spaces to show pitch.
+Higher notes are placed higher on the staff.
+</p>
+<button onclick="goLessons()">⬅ Back</button>
+</section>
+
+<!-- NOTES -->
+<section id="notes" class="hidden lesson">
+<h3>Musical Notes</h3>
+<p>
+The basic musical notes are:
+C – D – E – F – G – A – B
+These notes repeat to form scales.
+</p>
+<button onclick="goLessons()">⬅ Back</button>
+</section>
+
+<!-- PRACTICE -->
+<section id="practice" class="hidden">
+<h3>Piano Practice</h3>
+
+<div class="keyboard">
+    <div class="key" onclick="play('c')">C</div>
+    <div class="key" onclick="play('d')">D</div>
+    <div class="key" onclick="play('e')">E</div>
+    <div class="key" onclick="play('f')">F</div>
+    <div class="key" onclick="play('g')">G</div>
+    <div class="key" onclick="play('a')">A</div>
+    <div class="key" onclick="play('b')">B</div>
+</div>
+
+<button onclick="goHome()">⬅ Back</button>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="hidden">
+<h3>Quiz</h3>
+<p>Which note comes after C?</p>
+<button onclick="answer('d')">D</button>
+<button onclick="answer('f')">F</button>
+<p id="result"></p>
+<button onclick="goHome()">⬅ Back</button>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
